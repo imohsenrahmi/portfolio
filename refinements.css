@@ -1,0 +1,219 @@
+
+/* Portfolio refinement — responsive layout, visual hierarchy and contact panel */
+:root{--brand-ink:#11182b;--brand-violet:#795cff;--brand-cyan:#22c7df}
+.topbar{background:color-mix(in srgb,var(--bg-2) 91%,transparent);border-bottom:1px solid color-mix(in srgb,var(--grad-a) 20%,var(--line));box-shadow:0 8px 30px -24px rgba(20,25,55,.55)}
+.topbar-scrolled{background:color-mix(in srgb,var(--bg) 88%,transparent)}
+.topbar-inner{min-width:0}
+.brand .logo-mark{filter:drop-shadow(0 4px 12px rgba(34,199,223,.2))}
+.footer{background:linear-gradient(125deg,#10182d 0%,#182747 54%,#123b4c 100%);color:#f3f6ff;border-top:1px solid rgba(135,160,255,.28);padding-block:42px 34px}
+.footer .brand-name,.footer .brand-role,.footer .footer-mid p,.footer .footer-mid small{color:#e0e8ff}
+.footer .brand .logo-mark{color:#fff}
+.footer .back-top,.footer .foot-social a{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff}
+.footer-mid:before{content:"هر قدمی که با امید برداشته شود، می‌تواند آغاز یک مسیر تازه باشد.";display:block;max-width:620px;margin:0 auto 13px;color:#b9d5f4;font-size:14px;font-weight:600;letter-spacing:0}
+.contact-section{padding-block:110px 120px}
+.contact-inner{max-width:900px;padding:clamp(28px,5vw,58px);border:1px solid color-mix(in srgb,var(--grad-a) 26%,var(--line));border-radius:30px;background:linear-gradient(135deg,color-mix(in srgb,var(--surface-2) 80%,var(--grad-a) 8%),color-mix(in srgb,var(--surface) 80%,var(--grad-b) 8%));box-shadow:0 28px 80px -48px rgba(69,83,170,.45);overflow:hidden}
+.contact-inner:before{content:"</>";position:absolute;inset-inline-end:5%;top:4%;font:700 clamp(5rem,13vw,10rem)/1 var(--font-display);letter-spacing:-.1em;color:var(--grad-a);opacity:.07;pointer-events:none}
+.contact-links{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.contact-links a{min-width:0;justify-content:flex-start;background:color-mix(in srgb,var(--surface-2) 78%,transparent);border-color:var(--line-strong);transition:transform .3s var(--ease),border-color .3s,background .3s}
+.contact-links a:hover{transform:translateY(-4px);border-color:var(--grad-b);background:var(--surface-2)}
+.contact-links a span,.contact-links a strong{min-width:0;overflow-wrap:anywhere}
+.logo-mark svg{overflow:visible}
+@media(max-width:900px){
+ .section-wrap{padding-inline:22px}
+ .hero{gap:26px}
+ .contact-inner{max-width:760px}
+}
+@media(max-width:700px){
+ :root{--page-x:18px;--nav-h:64px}
+ html,body,#root{width:100%;max-width:100%;overflow-x:clip}
+ body{font-size:15px}
+ .section-wrap{width:100%;max-width:100%;padding-inline:18px}
+ .topbar-inner{padding-inline:15px;gap:8px}
+ .brand{gap:8px;min-width:0}
+ .brand-name{font-size:12px;letter-spacing:.11em}
+ .top-actions{flex:0 0 auto;gap:6px}
+ .hero{grid-template-columns:minmax(0,1fr);gap:22px;min-height:auto;padding-top:calc(var(--nav-h) + 52px);padding-bottom:64px;text-align:center}
+ .hero-copy{width:100%;min-width:0;order:0}
+ .hero-visual{width:min(100%,390px);min-width:0;margin-inline:auto;order:1}
+ .hero-eyebrow,.hero-roles,.hero-actions,.hero-social{justify-content:center}
+ .hero-eyebrow{font-size:10px;letter-spacing:.12em;gap:8px;flex-wrap:wrap}
+ .hero h1{font-size:clamp(2rem,8.2vw,2.8rem);line-height:1.18;overflow-wrap:anywhere}
+ .hero-intro{font-size:14.5px;line-height:1.8;margin:18px auto 0;max-width:560px}
+ .hero-roles{gap:7px}
+ .hero-roles .role-chip{font-size:11.5px;padding:6px 11px}
+ .hero-actions{display:flex;flex-direction:column;align-items:stretch;width:min(100%,420px);margin:26px auto 0;gap:10px}
+ .hero-actions>*{width:100%;justify-content:center}
+ .hero-social{gap:9px}
+ .contact-section{padding-block:74px 76px}
+ .contact-inner{width:100%;padding:28px 18px;border-radius:23px}
+ .contact-inner h2{font-size:clamp(2rem,8vw,2.7rem)}
+ .contact-desc{font-size:14.5px;line-height:1.8}
+ .contact-actions{margin-top:24px}
+ .contact-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:28px}
+ .contact-links a{padding:12px 10px;gap:8px;border-radius:13px;font-size:12px}
+ .footer{padding-block:30px calc(28px + var(--sab))}
+ .footer-inner{gap:18px}
+ .footer-mid:before{font-size:13px;line-height:1.9;padding-inline:8px}
+}
+@media(max-width:390px){
+ .topbar-inner{padding-inline:11px}
+ .brand-name{font-size:11px}
+ .top-actions{gap:4px}
+ .icon-btn{width:35px;height:35px}
+ .hero h1{font-size:clamp(1.8rem,8vw,2.2rem)}
+ .hero-intro{font-size:13.5px}
+ .contact-links{grid-template-columns:minmax(0,1fr)}
+ .contact-links a{justify-content:center}
+}
+@media(hover:none){
+ .contact-links a:hover{transform:none}
+}
+
+/* MR portfolio — compact mobile hero, editorial expertise and premium contact footer */
+@media (max-width:760px){
+  :root{--nav-h:58px;--page-x:15px}
+  body{padding-bottom:calc(68px + var(--sab));}
+  .hero{
+    min-height:calc(100svh - var(--nav-h) - 66px);
+    height:auto;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto 1fr;
+    align-content:center;
+    gap:7px;
+    padding:calc(var(--nav-h) + 10px) 15px 14px;
+    text-align:center;
+  }
+  .hero-visual{order:-1;min-height:0!important;height:clamp(112px,19svh,158px);width:100%;margin:0 auto;display:grid;place-items:center;overflow:visible}
+  .portrait-frame{width:clamp(108px,30vw,150px)!important}
+  .portrait{animation:none!important;box-shadow:0 12px 35px #0b163733}
+  .portrait-glow{inset:-12px;filter:blur(20px)}
+  .orbit-ring.r1{width:clamp(132px,36vw,174px);height:clamp(132px,36vw,174px)}
+  .orbit-ring.r2{display:none}
+  .hero-cards{display:none}
+  .hero-copy{order:1;gap:0;min-width:0;width:100%;align-items:center}
+  .status-pill{font-size:10px;padding:5px 11px;margin-bottom:9px}
+  .hero-eyebrow{font-size:9px;letter-spacing:.13em;margin-bottom:8px;gap:7px}
+  .hero h1{font-size:clamp(1.65rem,7.2vw,2.2rem);line-height:1.08;letter-spacing:-.045em;margin:0 auto;max-width:600px}
+  .hero-intro{font-size:clamp(11px,3.2vw,13px);line-height:1.55;margin:9px auto 0;max-width:560px}
+  .hero-roles{gap:5px;margin-top:10px}
+  .hero-roles .role-chip{font-size:10px;padding:5px 9px}
+  .hero-actions{width:min(100%,360px);margin:12px auto 0;gap:7px}
+  .hero-actions>*{min-height:43px}
+  .hero-social{margin-top:9px;gap:7px}
+  .hero-social a{width:36px;height:36px}
+  .scroll-cue,.hero-side-note{display:none!important}
+  .mobile-tabbar{padding-top:6px;padding-bottom:calc(6px + var(--sab));}
+  .content-section{padding-block:58px}
+  .section-heading{margin-bottom:26px}
+  /* Skills become an editorial capability list instead of a wall of cards. */
+  .skill-groups{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--line)}
+  .skill-group{padding:17px 2px;background:transparent!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important}
+  .skill-group:before,.skill-group:after{display:none!important}
+  .skill-group-head{margin-bottom:10px}
+  .skill-group-head .g-icon{width:34px;height:34px;border-radius:10px}
+  .skill-items span{padding:5px 9px;font-size:10.5px}
+  /* Keep the services section as the distinct, visual card-based section. */
+  .services-grid{grid-template-columns:1fr;gap:11px}
+  .service-card{padding:19px 18px;border-radius:18px}
+  .contact-section{padding-block:54px 60px}
+  .contact-inner{padding:25px 16px;border-radius:22px}
+  .contact-links{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .contact-links a{font-size:11px;padding:11px 8px}
+  .footer{padding:34px 18px calc(28px + var(--sab));background:linear-gradient(145deg,#080f22 0%,#111f3d 58%,#123c50 100%);}
+  .footer-inner{display:grid;grid-template-columns:1fr;justify-items:center;text-align:center;gap:16px}
+  .footer .brand{justify-content:center}
+  .footer-mid{max-width:420px}
+  .footer-mid:before{font-size:13px;line-height:1.8;margin-bottom:13px}
+  .footer-phones{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+  .footer-phones a{display:inline-flex;align-items:center;gap:7px;padding:9px 12px;border:1px solid rgba(195,213,255,.2);border-radius:12px;background:rgba(255,255,255,.07);color:#f3f6ff;font:600 12px var(--font-display);text-decoration:none;direction:ltr}
+  .footer-phones a:before{content:'☎';color:#55d9e8}
+}
+@media(max-width:390px){
+ .hero{gap:5px;padding-top:calc(var(--nav-h) + 7px);padding-bottom:8px}
+ .hero-visual{height:clamp(100px,16svh,126px)}
+ .portrait-frame{width:108px!important}
+ .status-pill{margin-bottom:7px}
+ .hero h1{font-size:clamp(1.55rem,7vw,1.85rem)}
+ .hero-intro{font-size:11px;line-height:1.48;margin-top:7px}
+ .hero-roles{margin-top:7px}
+ .hero-actions{margin-top:9px}
+ .hero-social{margin-top:7px}
+}
+@media(max-height:740px) and (max-width:760px){
+ .hero{padding-top:calc(var(--nav-h) + 4px);gap:4px}
+ .hero-visual{height:100px}
+ .portrait-frame{width:96px!important}
+ .status-pill{margin-bottom:5px}
+ .hero-intro{font-size:10.5px;line-height:1.4;margin-top:5px}
+ .hero-roles{margin-top:6px}
+ .hero-actions{margin-top:7px}
+ .hero-social{margin-top:5px}
+}
+.footer-phones{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:14px}
+.footer-phones a{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid rgba(195,213,255,.2);border-radius:12px;background:rgba(255,255,255,.07);color:#f3f6ff;font:600 12px var(--font-display);text-decoration:none;direction:ltr;transition:background .25s,border-color .25s,transform .25s}
+.footer-phones a:before{content:'☎';color:#55d9e8}
+.footer-phones a:hover{background:rgba(255,255,255,.13);border-color:rgba(85,217,232,.5);transform:translateY(-2px)}
+
+
+/* MR refinement — compact horizontal capability roadmap, centered contact links, signature monogram */
+.logo-mark{isolation:isolate;filter:drop-shadow(0 5px 13px rgba(89,126,235,.22));}
+.logo-mark rect{fill:color-mix(in srgb,var(--surface-2) 82%,transparent);}
+.logo-mark path{transition:stroke-width .25s ease,filter .25s ease;}
+.brand:hover .logo-mark{filter:drop-shadow(0 0 12px rgba(76,190,230,.38));}
+
+/* The six expertise groups read as one connected engineering journey. */
+.skills-section .section-heading{margin-bottom:clamp(20px,3vw,34px);}
+.skills-section .skills-layout{gap:14px;margin-bottom:22px;}
+.skills-section .polyglot-card{padding:20px 22px;}
+.skills-section .skills-banner{padding:16px 20px;}
+.skill-groups{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-items:stretch;}
+.skill-groups:before{content:"";position:absolute;inset-inline:7.5%;top:19px;height:1px;background:linear-gradient(90deg,transparent,var(--grad-a),var(--grad-b),transparent);opacity:.55;pointer-events:none;}
+.skill-group{position:relative;z-index:1;min-width:0;padding:14px 12px 13px!important;border-radius:16px!important;background:color-mix(in srgb,var(--surface) 82%,transparent)!important;border:1px solid var(--line)!important;box-shadow:0 12px 28px -25px rgba(35,52,105,.45)!important;}
+.skill-group:before,.skill-group:after{display:none!important;}
+.skill-group-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px;margin-bottom:10px;}
+.skill-group-head .g-icon{width:38px;height:38px;border-radius:13px;border:1px solid color-mix(in srgb,var(--grad-a) 30%,var(--line));box-shadow:0 0 0 5px var(--bg);background:var(--surface-2);}
+.skill-group-head h3{font-size:clamp(11px,.9vw,13px);line-height:1.45;text-align:center;}
+.skill-items{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;}
+.skill-items span{font-size:10px;padding:5px 7px;line-height:1.35;}
+
+/* Contact links are centered as a balanced communication hub. */
+.contact-inner{margin-inline:auto;text-align:center;}
+.contact-inner>div:first-child{margin-inline:auto;}
+.contact-actions{justify-content:center;}
+.contact-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:12px;max-width:760px;margin:30px auto 0;}
+.contact-links a{flex:0 1 220px;min-width:190px;justify-content:center;text-align:center;}
+.contact-links a>span{display:flex;flex-direction:column;align-items:center;min-width:0;}
+.contact-links a small,.contact-links a b{text-align:center;overflow-wrap:anywhere;}
+.contact-desc{max-width:650px;margin-inline:auto;}
+.contact-inner:before{inset-inline:0;text-align:center;top:2%;}
+
+@media(max-width:1050px){
+ .skill-groups{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+ .skill-groups:before{display:none;}
+ .skill-group{padding:13px 10px!important;}
+}
+@media(max-width:760px){
+ .skills-section .section-heading{margin-bottom:18px;}
+ .skills-section .skills-layout{gap:10px;margin-bottom:14px;}
+ .skills-section .polyglot-card{padding:16px;}
+ .skills-section .skills-banner{padding:13px 15px;}
+ .skill-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+ .skill-group{padding:12px 9px!important;border-radius:14px!important;}
+ .skill-group-head{gap:7px;margin-bottom:8px;}
+ .skill-group-head .g-icon{width:32px;height:32px;border-radius:10px;}
+ .skill-group-head h3{font-size:11px;}
+ .skill-items{gap:4px;}
+ .skill-items span{font-size:9.5px;padding:4px 6px;}
+ .contact-inner{display:flex;flex-direction:column;align-items:center;text-align:center;}
+ .contact-links{width:100%;max-width:500px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));justify-items:center;gap:9px;margin:22px auto 0;}
+ .contact-links a{width:100%;min-width:0;max-width:230px;min-height:68px;padding:10px 7px;justify-content:center;}
+ .contact-links a>span{align-items:center;}
+ .contact-actions{width:100%;align-items:center;}
+}
+@media(max-width:380px){
+ .skill-groups{gap:7px;}
+ .skill-group{padding:10px 7px!important;}
+ .skill-items span{font-size:9px;padding:4px 5px;}
+ .contact-links{gap:7px;}
+ .contact-links a{font-size:10px;}
+}

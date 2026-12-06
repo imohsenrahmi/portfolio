@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#06070d" />
+    <meta
+      name="description"
+      content="Mohsen Rahmi — Full-Stack Developer & Systems Analyst. 13 production systems delivered end-to-end for the Ministry of Education: analysis, design, coding, delivery and support."
+    />
+    <meta name="author" content="Mohsen Rahmi" />
+    <meta property="og:title" content="Mohsen Rahmi — Full-Stack Developer & Systems Analyst" />
+    <meta property="og:description" content="From analysis and design to coding, delivery and support — building digital systems that last." />
+    <meta property="og:type" content="website" />
+    <title>Mohsen Rahmi — Full-Stack Developer & Systems Analyst</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./favicon.svg" />
+    <script>
+      /* Apply saved language/theme before first paint (no FOUC, correct RTL from the start) */
+      (function () {
+        try {
+          var lang = localStorage.getItem("portfolio-lang") ||
+            (navigator.language && navigator.language.indexOf("fa") !== -1 ? "fa" : "en");
+          var theme = localStorage.getItem("portfolio-theme") || "dark";
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === "fa" ? "rtl" : "ltr";
+          document.documentElement.dataset.theme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", theme === "dark" ? "#06070d" : "#f4f5fa");
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-BAkiqqG5.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BDBO4muP.css">
+    <link rel="stylesheet" href="./refinements.css" />
+    <script defer src="./contact-enhancements.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
