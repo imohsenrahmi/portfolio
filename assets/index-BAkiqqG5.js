@@ -22250,14 +22250,14 @@ const uv = [
         fa: "تجربه وب مبتنی بر هوش مصنوعی",
       },
       text: {
-        en: "An intelligent digital experience exploring the possibilities of AI-powered interaction.",
-        fa: "تجربه‌ای هوشمند و دیجیتال برای کشف ظرفیت‌های تعامل انسان با هوش مصنوعی؛ از ایده تا محصولی واقعی روی وب.",
+        en: "A structured learning roadmap from AI and large language models to Agentic AI, RAG, architecture and production deployment.",
+        fa: "نقشه‌راهی ساخت‌یافته برای یادگیری هوش مصنوعی؛ از مبانی و مدل‌های زبانی تا Agentic AI، معماری، RAG و استقرار در محیط واقعی.",
       },
       tags: {
         en: ["AI / LLM", "React", "Web"],
         fa: ["هوش مصنوعی", "React", "وب"],
       },
-      url: "https://imohsenrahmi.github.io/m_ai",
+      url: "https://imohsenrahmi.github.io/m_ai/",
       image: "./images/MAI.png",
     },
     {
@@ -22290,9 +22290,98 @@ const uv = [
       url: "https://mohsen-s4i0.onrender.com/",
       image: "./images/portfolio-site.png",
     },
-  ],
-  rv = [
     {
+      id: "phonestore",
+      name: "PhoneStore",
+      type: { en: "E-COMMERCE · DIGITAL STORE", fa: "فروشگاه آنلاین دیجیتال" },
+      text: {
+        en: "An online storefront for smartphones and digital accessories, with clear product categories and a streamlined shopping journey.",
+        fa: "فروشگاهی برای معرفی و عرضه گوشی‌های هوشمند و لوازم دیجیتال، با دسته‌بندی محصولات و مسیر ساده خرید.",
+      },
+      tags: {
+        en: ["E-commerce", "Smartphones", "Web"],
+        fa: ["فروشگاه آنلاین", "موبایل", "وب"],
+      },
+      url: "https://phonestore-3gob.onrender.com/",
+      image: "./images/project-phone-store.svg",
+    },
+    {
+      id: "lanest",
+      name: "Lanest",
+      type: { en: "LAND & PROPERTY PLATFORM", fa: "سامانه اراضی و املاک" },
+      text: {
+        en: "A land and property information platform for organizing, reviewing and tracking parcel records.",
+        fa: "سامانه‌ای برای نمایش، سامان‌دهی و پیگیری اطلاعات مرتبط با قطعات زمین و املاک.",
+      },
+      tags: {
+        en: ["Information System", "Property", "Web App"],
+        fa: ["سامانه اطلاعاتی", "املاک", "وب‌اپ"],
+      },
+      url: "https://lanest.onrender.com/",
+      image: "./images/project-lanest.svg",
+    },
+    {
+      id: "portfolio-f8lg",
+      name: "Mohsen Rahmi — Portfolio",
+      type: { en: "PERSONAL PORTFOLIO", fa: "وب‌سایت شخصی و رزومه" },
+      text: {
+        en: "A developer portfolio presenting professional skills, experience, services and selected software projects.",
+        fa: "وب‌سایت شخصی توسعه‌دهنده برای معرفی تخصص‌ها، سوابق، خدمات و مجموعه‌ای از پروژه‌های نرم‌افزاری.",
+      },
+      tags: {
+        en: ["Portfolio", "Frontend", "Responsive UI"],
+        fa: ["پورتفولیو", "فرانت‌اند", "طراحی واکنش‌گرا"],
+      },
+      url: "https://portfolio-f8lg.onrender.com/",
+      image: "./images/project-portfolio.svg",
+    },
+    {
+      id: "react-interview-handbook",
+      name: "MR React Interview Handbook",
+      type: { en: "LEARNING · DIGITAL LIBRARY", fa: "کتابخانه آموزشی و آمادگی مصاحبه" },
+      text: {
+        en: "A React and frontend learning library with 20 chapters, 136 topic-based code examples and a 400-question interview bank.",
+        fa: "کتابخانه آموزشی و فضای مطالعه React و فرانت‌اند، شامل ۲۰ فصل، ۱۳۶ نمونه‌کد موضوعی و بانک ۴۰۰ پرسش مصاحبه.",
+      },
+      tags: {
+        en: ["React", "JavaScript", "Interview Prep"],
+        fa: ["React", "جاوااسکریپت", "مصاحبه فنی"],
+      },
+      url: "https://imohsenrahmi.github.io/mr-react-interview-handbook/",
+      image: "./images/project-react-handbook.svg",
+    },
+    {
+      id: "medu-portal",
+      name: "پنجره واحد خدمات آموزش‌وپرورش",
+      type: { en: "EDUCATION SERVICES PORTAL", fa: "درگاه خدمات الکترونیکی آموزش‌وپرورش" },
+      text: {
+        en: "The unified Ministry of Education portal for accessing personal, organizational and legal-entity services.",
+        fa: "درگاه یکپارچه خدمات الکترونیکی آموزش‌وپرورش برای دسترسی کاربران به خدمات شخصی، سازمانی و اشخاص حقوقی.",
+      },
+      tags: {
+        en: ["Education", "Government Portal", "Online Services"],
+        fa: ["آموزش‌وپرورش", "درگاه سازمانی", "خدمات الکترونیکی"],
+      },
+      url: "https://my.medu.ir/login.html?1",
+      image: "./images/project-medu.svg",
+    },
+    {
+      id: "fitex",
+      name: "Fitex",
+      type: { en: "FITNESS E-COMMERCE", fa: "فروشگاه آنلاین تناسب اندام" },
+      text: {
+        en: "An online store for bodybuilding and fitness equipment, including strength training, yoga, Pilates and workout accessories.",
+        fa: "فروشگاه آنلاین تجهیزات بدنسازی و تناسب اندام با دسته‌بندی‌های تمرین قدرتی، یوگا، پیلاتس و لوازم ورزشی.",
+      },
+      tags: {
+        en: ["E-commerce", "Fitness", "Product Catalog"],
+        fa: ["فروشگاه آنلاین", "تناسب اندام", "کاتالوگ محصول"],
+      },
+      url: "https://fitex.ir/",
+      image: "./images/project-fitex.svg",
+    },
+  ],
+  rv = [    {
       icon: D4,
       title: { en: "Analysis", fa: "تحلیل" },
       desc: {
