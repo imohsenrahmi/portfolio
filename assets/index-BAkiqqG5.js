@@ -22224,24 +22224,106 @@ function Fh({ size: a = 40, animated: l = !1, className: o = "" }) {
   const u = hv.useId().replace(/[:]/g, "");
   return v.jsxs("svg", {
     className: `logo-mark ${l ? "logo-mark-animated" : ""} ${o}`,
-    width: a, height: a, viewBox: "0 0 64 64", fill: "none",
+    width: a,
+    height: a,
+    viewBox: "0 0 64 64",
+    fill: "none",
     "aria-hidden": "true",
     children: [
-      v.jsx("defs", { children: v.jsxs("linearGradient", {
-        id: `lg-${u}`, x1: "7", y1: "5", x2: "57", y2: "59", gradientUnits: "userSpaceOnUse",
-        children: [v.jsx("stop", { offset: "0", stopColor: "#9B7BFF" }), v.jsx("stop", { offset: ".52", stopColor: "#55B8F4" }), v.jsx("stop", { offset: "1", stopColor: "#36D6D5" })]
-      })}),
-      v.jsx("rect", { x: "2.5", y: "2.5", width: "59", height: "59", rx: "17", fill: "color-mix(in srgb, currentColor 5%, transparent)", stroke: `url(#lg-${u})`, strokeWidth: "1.8" }),
-      v.jsx("path", { d: "M12 46V18L31.5 36L51 18V46", stroke: `url(#lg-${u})`, strokeWidth: "3.4", strokeLinecap: "round", strokeLinejoin: "round" }),
-      v.jsx("path", { d: "M32 46V19H40.5C46 19 49 22.1 49 27.1C49 32 45.7 35 40.5 35H32L48.5 46", stroke: "currentColor", strokeWidth: "2.8", strokeLinecap: "round", strokeLinejoin: "round" }),
-      v.jsx("path", { d: "M31.5 36V51", stroke: `url(#lg-${u})`, strokeWidth: "1.5", strokeLinecap: "round", opacity: ".85" }),
-      v.jsx("circle", { cx: "31.5", cy: "52", r: "2.2", fill: `url(#lg-${u})` }),
+      v.jsx("defs", {
+        children: v.jsxs("linearGradient", {
+          id: `lg-${u}`,
+          x1: "7",
+          y1: "5",
+          x2: "57",
+          y2: "59",
+          gradientUnits: "userSpaceOnUse",
+          children: [
+            v.jsx("stop", { offset: "0", stopColor: "#9B7BFF" }),
+            v.jsx("stop", { offset: ".52", stopColor: "#55B8F4" }),
+            v.jsx("stop", { offset: "1", stopColor: "#36D6D5" }),
+          ],
+        }),
+      }),
+      v.jsx("rect", {
+        x: "2.5",
+        y: "2.5",
+        width: "59",
+        height: "59",
+        rx: "17",
+        fill: "color-mix(in srgb, currentColor 5%, transparent)",
+        stroke: `url(#lg-${u})`,
+        strokeWidth: "1.8",
+      }),
+      v.jsx("path", {
+        d: "M12 46V18L31.5 36L51 18V46",
+        stroke: `url(#lg-${u})`,
+        strokeWidth: "3.4",
+        strokeLinecap: "round",
+        strokeLinejoin: "round",
+      }),
+      v.jsx("path", {
+        d: "M32 46V19H40.5C46 19 49 22.1 49 27.1C49 32 45.7 35 40.5 35H32L48.5 46",
+        stroke: "currentColor",
+        strokeWidth: "2.8",
+        strokeLinecap: "round",
+        strokeLinejoin: "round",
+      }),
+      v.jsx("path", {
+        d: "M31.5 36V51",
+        stroke: `url(#lg-${u})`,
+        strokeWidth: "1.5",
+        strokeLinecap: "round",
+        opacity: ".85",
+      }),
+      v.jsx("circle", {
+        cx: "31.5",
+        cy: "52",
+        r: "2.2",
+        fill: `url(#lg-${u})`,
+      }),
       v.jsx("circle", { cx: "12", cy: "14", r: "1.7", fill: `url(#lg-${u})` }),
-      v.jsx("circle", { cx: "51", cy: "14", r: "1.7", fill: `url(#lg-${u})` })
-    ]
+      v.jsx("circle", { cx: "51", cy: "14", r: "1.7", fill: `url(#lg-${u})` }),
+    ],
   });
 }
 const uv = [
+      {
+      id: "medu-portal",
+      name: "پنجره واحد خدمات آموزش‌وپرورش",
+      type: {
+        en: "EDUCATION SERVICES PORTAL",
+        fa: "درگاه خدمات الکترونیکی آموزش‌وپرورش",
+      },
+      text: {
+        en: "The unified Ministry of Education portal for accessing personal, organizational and legal-entity services.",
+        fa: "درگاه یکپارچه خدمات الکترونیکی آموزش‌وپرورش برای دسترسی کاربران به خدمات شخصی، سازمانی و اشخاص حقوقی.",
+      },
+      tags: {
+        en: ["Education", "Government Portal", "Online Services"],
+        fa: ["آموزش‌وپرورش", "درگاه سازمانی", "خدمات الکترونیکی"],
+      },
+      url: "https://my.medu.ir/login.html?1",
+      image: "./images/project-medu.svg",
+    },
+    {
+      id: "mr-workspace",
+      name: "MR Workspace",
+      type: {
+        en: "TEAM & WORK MANAGEMENT",
+        fa: "پلتفرم مدیریت تیم و کار",
+      },
+      text: {
+        en: "A unified workspace for organizing teams, projects, boards, and tasks, with role-based access, collaboration, and operational insights.",
+        fa: "محیط کاری یکپارچه برای سازمان‌دهی تیم‌ها، پروژه‌ها و وظایف؛ با قابلیت مدیریت دسترسی، همکاری تیمی و تحلیل عملکرد.",
+      },
+      tags: {
+        en: ["Product", "Web app", "Team management", "Task management"],
+        fa: ["محصول", "وب‌اپ", "مدیریت تیم", "مدیریت وظایف"],
+      },
+      url: "https://portfolio-f8lg.onrender.com/",
+      image: "./images/mr-workspace.png",
+    },
     {
       id: "mai",
       name: "M.AI",
@@ -22338,7 +22420,10 @@ const uv = [
     {
       id: "react-interview-handbook",
       name: "MR React Interview Handbook",
-      type: { en: "LEARNING · DIGITAL LIBRARY", fa: "کتابخانه آموزشی و آمادگی مصاحبه" },
+      type: {
+        en: "LEARNING · DIGITAL LIBRARY",
+        fa: "کتابخانه آموزشی و آمادگی مصاحبه",
+      },
       text: {
         en: "A React and frontend learning library with 20 chapters, 136 topic-based code examples and a 400-question interview bank.",
         fa: "کتابخانه آموزشی و فضای مطالعه React و فرانت‌اند، شامل ۲۰ فصل، ۱۳۶ نمونه‌کد موضوعی و بانک ۴۰۰ پرسش مصاحبه.",
@@ -22349,21 +22434,6 @@ const uv = [
       },
       url: "https://imohsenrahmi.github.io/mr-react-interview-handbook/",
       image: "./images/project-react-handbook.svg",
-    },
-    {
-      id: "medu-portal",
-      name: "پنجره واحد خدمات آموزش‌وپرورش",
-      type: { en: "EDUCATION SERVICES PORTAL", fa: "درگاه خدمات الکترونیکی آموزش‌وپرورش" },
-      text: {
-        en: "The unified Ministry of Education portal for accessing personal, organizational and legal-entity services.",
-        fa: "درگاه یکپارچه خدمات الکترونیکی آموزش‌وپرورش برای دسترسی کاربران به خدمات شخصی، سازمانی و اشخاص حقوقی.",
-      },
-      tags: {
-        en: ["Education", "Government Portal", "Online Services"],
-        fa: ["آموزش‌وپرورش", "درگاه سازمانی", "خدمات الکترونیکی"],
-      },
-      url: "https://my.medu.ir/login.html?1",
-      image: "./images/project-medu.svg",
     },
     {
       id: "fitex",
@@ -22381,7 +22451,8 @@ const uv = [
       image: "./images/project-fitex.svg",
     },
   ],
-  rv = [    {
+  rv = [
+    {
       icon: D4,
       title: { en: "Analysis", fa: "تحلیل" },
       desc: {
