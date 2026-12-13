@@ -11,6 +11,7 @@
   function o(c) {
     const h = {};
     return (
+      
       c.integrity && (h.integrity = c.integrity),
       c.referrerPolicy && (h.referrerPolicy = c.referrerPolicy),
       c.crossOrigin === "use-credentials"
