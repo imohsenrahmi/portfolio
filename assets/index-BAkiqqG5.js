@@ -11,7 +11,6 @@
   function o(c) {
     const h = {};
     return (
-      
       c.integrity && (h.integrity = c.integrity),
       c.referrerPolicy && (h.referrerPolicy = c.referrerPolicy),
       c.crossOrigin === "use-credentials"
@@ -22323,7 +22322,7 @@ const uv = [
         fa: ["محصول", "وب‌اپ", "مدیریت تیم", "مدیریت وظایف"],
       },
       url: "https://portfolio-f8lg.onrender.com/",
-      image: "./images/mr-workspace.png",
+      image: "./images/mrw.png",
     },
     {
       id: "mai",
