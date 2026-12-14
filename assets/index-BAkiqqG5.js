@@ -22358,21 +22358,6 @@ const uv = [
       image: "./images/halyab.png",
     },
     {
-      id: "archive",
-      name: "Personal Archive",
-      type: { en: "CREATIVE DEVELOPMENT", fa: "توسعه خلاقانه" },
-      text: {
-        en: "A personal space for experiments, selected work, and ongoing explorations.",
-        fa: "فضایی شخصی برای آزمایش‌های فنی، نمونه‌کارهای منتخب و اکتشاف‌های پیوسته در توسعه وب.",
-      },
-      tags: {
-        en: ["Creative code", "Frontend"],
-        fa: ["کدنویسی خلاق", "فرانت‌اند"],
-      },
-      url: "https://mohsen-s4i0.onrender.com/",
-      image: "./images/portfolio-site.png",
-    },
-    {
       id: "phonestore",
       name: "PhoneStore",
       type: { en: "E-COMMERCE · DIGITAL STORE", fa: "فروشگاه آنلاین دیجیتال" },
